@@ -1,16 +1,13 @@
-## Hi there 👋
+# Elliot Cassem
 
-<!--
-**cassem96-arch/cassem96-arch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Analyst | SQL, Python, Power BI
 
-Here are some ideas to get you started:
+Security: Sentinel SIEM, Splunk | Nashville, TN
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured project
+
+- [Sapiens Market Briefing Dashboard](https://github.com/cassem96-arch/Sapiens-market-briefing-dashboard)
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/elliot-cassem/)
